@@ -11,7 +11,7 @@ def helloworld():
 
 @app.route("/aiprototype")  #บอกว่าเรียกใช้ web ไหน
 def helloKKU():
-    return "AI Prototype /n Department of Statistics, Khon Kaen University"
+    return """<h1>AI Prototype</h1> <h2>Department of Statistics, Khon Kaen University</h2>"""
 
 if __name__ == "__main__":   # run code 
     app.run(host='0.0.0.0',debug=True,port=5001) #host='0.0.0.0' = run on internet ,port=5001
