@@ -2,7 +2,7 @@ import time
 import argparse
 
 def parse_input():
-    parse = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser()
     
     parser.add_argument(
         '--round',
@@ -17,7 +17,7 @@ def parse_input():
 if __name__ == "__main__":
     input_v = parse_input()
 
-    for i in range(input_v):
+    for i in range(input_v.round):
         time.sleep(1)
         print(f'XXX{i}XXX')
 
