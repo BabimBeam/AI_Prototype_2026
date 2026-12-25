@@ -23,6 +23,6 @@ if __name__ == "__main__":
         'program': 'sids'
     }
         
-x = requests.post(url.address, data = json.dumps(myobj))
-output = json.loads(x.text)
-print(output['y'])
+    x = requests.post(url.address, data = json.dumps(myobj))
+    output = json.loads(x.text)
+    print(output['y'])
