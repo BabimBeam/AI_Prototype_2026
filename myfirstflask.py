@@ -145,3 +145,11 @@ def chayada_cv_api():
 
 if __name__ == "__main__":   # run code
     app.run(host='0.0.0.0',debug=True,port=5001) #host='0.0.0.0' = run on internet ,port=5001
+    
+
+@app.route('/receive_get', methods=['GET'])
+def web_service_API_GET():
+    msg = request.args.get('msg')
+    name = request.args.get('name')
+    print(f'the input message from GET is {msg} from {name}.')
+    return f'{msg} from {name} received !'
